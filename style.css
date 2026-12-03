@@ -27,6 +27,7 @@ h3 {
     color: gold;
     padding:30px;
    text-align: center;
+   font-size: clamp(0.8rem, 1.2vw
 }
   
   .navbars {
