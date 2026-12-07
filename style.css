@@ -17,6 +17,9 @@ h3 {
    text-align: center;
 }
 
+p {
+color: white;
+}
 .nav-links {
     text-align: center;
     display: flex;
