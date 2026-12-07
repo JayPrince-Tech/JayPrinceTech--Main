@@ -21,6 +21,8 @@ h3 {
     text-align: center;
     display: flex;
     list-style: none;
+   justify-content: center;
+    align-items: center;
 }
 
 .nav-links a {
