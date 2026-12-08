@@ -128,3 +128,7 @@ footer {
 label 
  color: white;
 }
+
+form {
+   display: flex;
+}
