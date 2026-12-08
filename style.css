@@ -20,7 +20,7 @@ h3 {
 p {
 color: white;
 text-align: center; 
-display: inline;
+display: block;
 }
 
 .nav-links {
