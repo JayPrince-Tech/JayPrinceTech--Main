@@ -130,8 +130,14 @@ label
 }
 
 form {
-   display: flex;
+display: flex;
 flex-direction: column;
+}
+
+.form-container {
+display: flex;
+flex-direction: column;
+   text-align: center;
 }
 
 a {
