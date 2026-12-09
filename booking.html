@@ -56,9 +56,18 @@
     <option value="several-issues">Several Issues</option>
 
     <option value="not-sure">Not Sure</option>
-
 </select>
- <label for="repair-type">Delivery Method</label>
+
+    <label>
+  Device Model
+    </label>
+   <input required focused type="text" id="device-model" name="device-model"
+    min-length="5"
+    max-length="130"
+    placeholder="Single Joycon"
+    /> 
+    
+    <label for="repair-type">Delivery Method</label>
 <select id="delivery-type" name="delivery-type" required>
 
     <option value="" disabled selected>
