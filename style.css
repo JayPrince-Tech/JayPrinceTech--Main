@@ -17,10 +17,15 @@ h3 {
    text-align: center;
 }
 
+h4 {
+   color: white;
+   text-align: top-left;
+}
+
 p {
-color: white;
-text-align: center; 
-display: block;
+   color: white;
+   text-align: center; 
+   display: block;
 }
 
 .nav-links {
