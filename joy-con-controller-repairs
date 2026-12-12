@@ -1,1 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+<title>phone.html</title>
+</head>
 
+  <body>
+<nav class= "navbars">
+ <ul class="nav-links">
+   <li><a href="index.html">Home</a></li>
+   <li><a href="categories.html">Repair Services</a></li>
+   <li><a href="booking.html">Book Now</a></li>
+   <li><a href="contact.html">Contact</a></li>
+   <li><a href="about_us.html">About Us</a></li>
+ </ul>
+</nav>
+ 
+    <h1>Ps5 Controller Repairs</h1>
+
+  <div class="service-container">
+   <div class="service-box">
+    <img src="pexels-userpascal-33350512.jpg" alt="close-up-Ps5-sticks">
+      <h3>Stick drift</h3>
+     <h4>Unwanted or innacurate joystick input</h4>
+     <h5><a href="ps5-stick-drift">Learn More</a></h5>
+   </div>
+  
+   <div class="service-box">
+    <img src="pexels-fox-58267-18910365.jpg" alt="custom-shell-image">
+      <h3>Shell swap</h3>
+    <h4>Replace or change controller housings</h4>
+    <h5><a href="ps5-stick-drift">Learn More</a></h5>
+   </div>
+ 
+  <div class="service-box">
+    <img src="pexels-introspectivedsgn-9408469.jpg" alt="ps5-controller-buttons">
+      <h3>Button Replacement</h3>
+  <h4>Replace damaged, unresponsive or stuck buttons</h4>
+  <h5><a href="ps5-stick-drift">Learn More</a></h5>
+  </div>
+  
+    <div class="service-box">
+    <img src="pexels-introspectivedsgn-9408468.jpg" alt="ps5-controller-charging">
+     <h3>Battery Replacement</h3>
+    <h4>Battery Issues. This'll probably do the trick</h4>
+    <h5><a href="ps5-stick-drift">Learn More</a></h5>  
+  </div>
+ 
+    <section>
+   <footer>
+    <div class="footer-container">
+
+        <div class="footer-section">
+            <h3>My Website</h3>
+            <p>Quality services you can trust.</p>
+        </div>
+
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="categories.html">Services</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="footer-section">
+            <h3>Contact</h3>
+            <p>Email: Jason123mk@gmail.com</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 JayPrinceTech. All rights reserved.</p>
+    </div>
+</footer>
+    </section>  
+    </body>
+
+</html>
