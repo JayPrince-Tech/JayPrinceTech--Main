@@ -89,17 +89,26 @@ justify-content: center;
    padding: 3px;
 }
 
-.selection grid {
+.selection-box {
    display: grid;
    grid-template-columns: repeat (3, 4fr);
-   padding: 15px;
-   text-align: center;
+   padding: 5px;
+   text-align: center, bottom;
    background-color: black;
-   justify-content: center;
    border: 2px;
+   border-radius: 2px;
    border-color: gold;
 }
 
+.selection-container {
+   text-align: center;
+   justify-content: center;
+   background-color: black;
+   padding: 15px;
+   height: 40%;
+   width: 60%;
+}
+   
 footer {
     width: 100%;
     box-sizing: border-box;
