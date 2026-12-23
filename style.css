@@ -89,6 +89,17 @@ justify-content: center;
    padding: 3px;
 }
 
+.selection grid {
+   display: grid;
+   grid-template-columns: repeat (3, 4fr);
+   padding: 15px;
+   text-align: center;
+   background-color: black;
+   justify-content: center;
+   border: 2px;
+   border-color: gold;
+}
+
 footer {
     width: 100%;
     box-sizing: border-box;
