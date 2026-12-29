@@ -46,6 +46,12 @@ p {
     text-align: center;
 }
 
+.form-titles{
+text-align: left;
+margin-bottom: 12px;
+font-size: 20px; 
+}
+
 .RepairButton {
     text-align: center;
 }
