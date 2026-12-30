@@ -170,6 +170,7 @@ footer {
 
 label {
  color: white;
+ display: block;
 }
 
 .form-container {
