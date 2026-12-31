@@ -27,17 +27,17 @@
  <section>
  <h2 class="form-titles">Contact Info</h2>
    
- <label>
+ <label for="customer-name">
   Full Name:
  </label>
    <input required type="text" id="text"
     min-length="2"
     max-length="100"
     placeholder="Jay Prince"
-    autocomplete="email"
+    autocomplete="name"
     />
 
-    <label>
+    <label for="customer-email">
      Email Address:
     </label>
     <input required type="email" id="email"
@@ -76,8 +76,8 @@
      </section>
 
      <h2 class="form-titles">Device Info</h2>
-   <label for="repair-type">Device Condition</label>
-<select id="repair-type" name="repair-type" required>
+   <label for="device-condition">Device Condition</label>
+<select id="device-condition" name="device-condition" required>
 
     <option value="" disabled required selected>
         Describe the Condition
@@ -96,8 +96,8 @@
     <option value="not-sure">Not Sure</option>
 </select>
 
- <label for="repair-type">Device Color</label>
-<select id="repair-type" name="repair-type" required>
+ <label for="device-color">Device Color</label>
+<select id="device-color" name="device-color" required>
 
     <option value="" disabled required selected>
         Choose your devices color
@@ -113,8 +113,8 @@
 </select>
      
 
-   <label for="brand-type">Device Brand</label>
-<select id="repair-type" name="repair-type" required>
+   <label for="device-brand">Device Brand</label>
+<select id="device-brand" name="device-brand" required>
 
     <option value="" disabled required selected>
         Choose your devices brand
@@ -132,8 +132,8 @@
 
     <option value="not-sure">Not Sure</option>
 </select>
-   <label for="brand-type">Device Types</label>
-<select id="repair-type" name="repair-type" required>
+   <label for="device-type">Device Types</label>
+<select id="device-type" name="device-type" required>
 
     <option value="" disabled required selected>
         Choose your devices type
@@ -148,7 +148,7 @@
     <option value="not-sure">Not Sure</option>
 </select>
     
-    <label>
+    <label for="device-model">
   Device Model
     </label>
    <input required focused type="text" id="device-model" name="device-model"
@@ -157,12 +157,12 @@
     placeholder="Single Joycon"
     /> 
     
-    <label for="repair-type">Delivery Method</label>
-<select id="delivery-type" name="delivery-type" required
+    <label for="delivery-method">Delivery Method</label>
+<select id="delivery-method" name="delivery-method" required
  placeholder="Choose your delivery method">
 
    
-    <label>
+    <label for="issue-description">
   Issues Description
     </label>
    <input required focused type="text" id="issue-description" name="issue-description"
