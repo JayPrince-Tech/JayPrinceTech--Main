@@ -154,16 +154,7 @@
    <input required focused type="text" id="device-model" name="device-model"
     minlength="2"
     maxlength="130"
-    placeholder="Single 
-   
-    <label for="issue-description">
-  Issues Description
-    </label>
-   <input required focused type="text" id="issue-description" name="issue-description"
-    minlength="9"
-    maxlength="399"
-    placeholder="My device is..."
-    /> 
+    placeholder="Single Joy-Con"
 </select>
  <label for="delivery-method">Delivery Method</label>
 
@@ -178,12 +169,25 @@
     <option value="Drop-Off">Drop-Off</option>
 
     <option value="Mail-In">Mail-In</option>
-
 </select>
+
+<label for="issue-description">
+    Issue Description
+</label>
+
+<textarea required
+          id="issue-description"
+          name="issue-description"
+          minlength="9"
+          maxlength="399"
+          placeholder="Describe the issue with your device">
+</textarea>
+ 
  <button type="submit">Submit Form</button>   
    </form>
   </div>
-    <section>
+    
+   <section>
    <footer>
     <div class="footer-container">
 
