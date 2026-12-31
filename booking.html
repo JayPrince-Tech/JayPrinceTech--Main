@@ -19,9 +19,12 @@
   <h1>Book a repair</h1>
 
    <div class="form-container">
-    <form action="">
-
-     <section>
+<form name="booking"
+      method="POST"
+      data-netlify="true"
+      action="/booking-success.html">
+   <input type="hidden" name="form-name" value="booking">
+ <section>
  <h2 class="form-titles">Contact Info</h2>
    
  <label>
@@ -178,7 +181,7 @@
     
  <button type="submit">Submit Form</button>   
    </form>
-   </div>
+  </div>
     <section>
    <footer>
     <div class="footer-container">
