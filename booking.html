@@ -154,13 +154,7 @@
    <input required focused type="text" id="device-model" name="device-model"
     minlength="2"
     maxlength="130"
-    placeholder="Single Joycon"
-    /> 
-    
-    <label for="delivery-method">Delivery Method</label>
-<select id="delivery-method" name="delivery-method" required
- placeholder="Choose your delivery method">
-
+    placeholder="Single 
    
     <label for="issue-description">
   Issues Description
@@ -170,14 +164,21 @@
     maxlength="399"
     placeholder="My device is..."
     /> 
- 
- <option value="" disabled required selected>
-        Delivery method
+</select>
+ <label for="delivery-method">Delivery Method</label>
+
+<select id="delivery-method"
+        name="delivery-method"
+        required>
+
+    <option value="" disabled selected>
+        Choose your delivery method
     </option>
 
     <option value="Drop-Off">Drop-Off</option>
 
-    <option value="Delivery">Mail-In</option>    
+    <option value="Mail-In">Mail-In</option>
+
 </select>
  <button type="submit">Submit Form</button>   
    </form>
