@@ -20,25 +20,7 @@
 
    <div class="form-container">
     <form action="">
-<fieldset>
-    <legend>Customer Address</legend>
 
-    <label for="street">Street Address:</label>
-    <input type="text" id="street" name="street" 
-           autocomplete="street-address" required>
-
-    <label for="city">City:</label>
-    <input type="text" id="city" name="city"
-           autocomplete="address-level2" required>
-
-    <label for="state">State:</label>
-    <input type="text" id="state" name="state"
-           autocomplete="address-level1" required>
-
-    <label for="zip">ZIP Code:</label>
-    <input type="text" id="zip" name="zip"
-           autocomplete="postal-code" required>
-</fieldset>
      <section>
  <h2 class="form-titles">Contact Info</h2>
    
@@ -59,7 +41,27 @@
      max-length="64"
      placeholder="example@email.com"
      />
-</section>
+<fieldset>
+    <legend>Customer Address</legend>
+
+    <label for="street">Street Address:</label>
+    <input type="text" id="street" name="street" 
+           autocomplete="street-address" required>
+
+    <label for="city">City:</label>
+    <input type="text" id="city" name="city"
+           autocomplete="address-level2" required>
+
+    <label for="state">State:</label>
+    <input type="text" id="state" name="state"
+           autocomplete="address-level1" required>
+
+    <label for="zip">ZIP Code:</label>
+    <input type="text" id="zip" name="zip"
+           autocomplete="postal-code" required>
+</fieldset>
+     
+     </section>
 
      <h2 class="form-titles">Device Info</h2>
    <label for="repair-type">Device Condition</label>
