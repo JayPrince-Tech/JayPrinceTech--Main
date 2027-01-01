@@ -9,31 +9,30 @@
 
  <!--Navigation-->
  <body>
-    <nav class= "navbars">
- <ul class="nav-links">
-   <li><a href="index.html">Home</a></li>
-   <li><a href="categories.html">Repair Services</a></li>
-   <li><a href="contact.html">Contact</a></li>
-   <li><a href="about_us.html">About Us</a></li>
- </ul>
-    </nav>
+  <nav class= "navbars">
+   <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="categories.html">Repair Services</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="about_us.html">About Us</a></li>
+   </ul>
+  </nav>
 
   <!--Booking Form-->
   <h1>Book a repair</h1>
-
-   <div class="form-container">
-    <form name="booking"
+  <div class="form-container">
+   <form name="booking"
       method="POST"
       data-netlify="true"
       action="/booking_success.html">
-    <input type="hidden" name="form-name" value="booking">
- <section>
- <h2 class="form-titles">Contact Info</h2>
+   <input type="hidden" name="form-name" value="booking">
+   <section>
+    <h2 class="form-titles">Contact Info</h2>
    
- <label for="customer-name">
-  Full Name:
- </label>
-   <input required type="text" id="customer-name" name="customer-name"
+    <label for="customer-name">
+     Full Name:
+    </label>
+    <input required type="text" id="customer-name" name="customer-name"
     minlength="2"
     maxlength="100"
     placeholder="Jay Prince"
@@ -50,9 +49,9 @@
      autocomplete="email"
      />
 
-   <label for="tel">
+    <label for="tel">
      Phone Number:
-   </label>
+    </label>
     <input required type="tel" id="tel" name="tel"
      minlength="10"
      maxlength="20"
@@ -75,15 +74,14 @@
     <label for="zip">ZIP Code:</label>
     <input type="text" id="zip" name="zip"
            autocomplete="postal-code" required>
-     
-     </section>
+   </section>
 
-     <h2 class="form-titles">Device Info</h2>
+   <h2 class="form-titles">Device Info</h2>
    <label for="device-condition">Device Condition</label>
-<select id="device-condition" name="device-condition" required>
+   <select id="device-condition" name="device-condition" required>
 
     <option value="" disabled selected>
-        Describe the Condition
+     Describe the Condition
     </option>
 
     <option value="Fully Functional">Fully Functional</option>
@@ -97,13 +95,13 @@
     <option value="several-issues">Several Issues</option>
 
     <option value="not-sure">Not Sure</option>
-</select>
+   </select>
 
- <label for="device-color">Device Color</label>
-<select id="device-color" name="device-color" required>
+   <label for="device-color">Device Color</label>
+   <select id="device-color" name="device-color" required>
 
     <option value="" disabled selected>
-        Choose your devices color
+     Choose your devices color
     </option>
 
     <option value="Black">Black</option>
@@ -113,14 +111,14 @@
     <option value="Purple">Purple</option>
 
     <option value="Red">Red</option>
-</select>
+   </select>
      
 
    <label for="device-brand">Device Brand</label>
-<select id="device-brand" name="device-brand" required>
+   <select id="device-brand" name="device-brand" required>
 
     <option value="" disabled selected>
-        Choose your devices brand
+     Choose your devices brand
     </option>
 
     <option value="Sony">Sony</option>
@@ -134,12 +132,12 @@
     <option value="Apple">Apple</option>
 
     <option value="not-sure">Not Sure</option>
-</select>
+   </select>
    <label for="device-type">Device Types</label>
-<select id="device-type" name="device-type" required>
+   <select id="device-type" name="device-type" required>
 
     <option value="" disabled selected>
-        Choose your devices type
+     Choose your devices type
     </option>
 
     <option value="Phone">Phone</option>
@@ -149,19 +147,19 @@
     <option value="Console">Console</option>
 
     <option value="not-sure">Not Sure</option>
-</select>
+   </select>
     
-    <label for="device-model">
-  Device Model
-    </label>
+   <label for="device-model">
+    Device Model
+   </label>
    <input required type="text" id="device-model" name="device-model"
     minlength="2"
     maxlength="130"
     placeholder="Single Joy-Con">
 
- <label for="delivery-method">Delivery Method</label>
+   <label for="delivery-method">Delivery Method</label>
 
-<select id="delivery-method"
+   <select id="delivery-method"
         name="delivery-method"
         required>
 
@@ -172,51 +170,50 @@
     <option value="Drop-Off">Drop-Off</option>
 
     <option value="Mail-In">Mail-In</option>
-</select>
+   </select>
 
-<label for="issue-description">
+   <label for="issue-description">
     Issue Description
-</label>
+   </label>
 
-<textarea required
+   <textarea required
           id="issue-description"
           name="issue-description"
           minlength="9"
           maxlength="399"
           placeholder="Describe the issue with your device">
-</textarea>
+   </textarea>
  
- <button type="submit">Submit Form</button>   
+   <button type="submit">Submit Form</button>   
    </form>
   </div>
     
    <!--Footer-->
-   <footer>
-    <div class="footer-container">
+  <footer>
+   <div class="footer-container">
 
-        <div class="footer-section">
-            <h3>My Website</h3>
-            <p>Quality services you can trust.</p>
-        </div>
-
-        <div class="footer-section">
-            <h3>Quick Links</h3>
-            <a href="index.html">Home</a>
-            <a href="categories.html">Services</a>
-            <a href="contact.html">Contact</a>
-        </div>
-
-        <div class="footer-section">
-            <h3>Contact</h3>
-            <p>Email: jason123mk@gmail.com</p>
-        </div>
-
+    <div class="footer-section">
+     <h3>My Website</h3>
+     <p>Quality services you can trust.</p>
     </div>
 
-    <div class="footer-bottom">
-        <p>&copy; 2026 JayPrinceTech. All rights reserved.</p>
+    <div class="footer-section">
+     <h3>Quick Links</h3>
+     <a href="index.html">Home</a>
+     <a href="categories.html">Services</a>
+     <a href="contact.html">Contact</a>
     </div>
-</footer> 
-  </body>
 
+    <div class="footer-section">
+     <h3>Contact</h3>
+     <p>Email: jason123mk@gmail.com</p>
+    </div>
+
+   </div>
+
+   <div class="footer-bottom">
+    <p>&copy; 2026 JayPrinceTech. All rights reserved.</p>
+   </div>
+  </footer> 
+ </body>
 </html>
