@@ -30,7 +30,7 @@ p {
 
 .nav-links {
     text-align: center;
-    display: flex;
+    display: flex; cc f
     list-style: none;
    justify-content: center;
     align-items: center;
@@ -44,6 +44,20 @@ p {
   
   .navbars {
     text-align: center;
+}
+
+.back-button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #333;
+  color: white;
+  transition: 0.3s;
+}
+
+.back-button:hover {
+  background-color: #555;
 }
 
 .form-group {
